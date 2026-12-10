@@ -1,21 +1,45 @@
 # Mode 2 — Imposter
 
 ## Core idea
-A social-deduction mode where players receive hidden roles, complete tasks, observe events, discuss suspicions, and vote.
+A social-deduction mode where players receive a hidden category and role, complete tasks where applicable, observe events, discuss suspicions, and vote.
 
 ## Players
 - Maximum players: 15.
-- Exact minimum and role distribution are still to be decided.
-- Room settings and role availability need further design.
+- Exact minimum and category/role distribution are still to be decided.
 
-## Main role categories
-- **Innocent:** completes tasks and tries to identify the Imposter team.
-- **Imposter:** tries to eliminate the Innocent team while avoiding identification.
-- **Neutral:** has a separate independent objective and may have a different win condition.
+## Three category system
+The owner confirmed exactly three categories: **INNOCENT**, **IMPOSTOR**, and **NEUTRAL**.
+
+### INNOCENT
+- Includes the plain Innocent role and special Innocent roles.
+- Plain Innocent has no special power and must complete tasks.
+- Special Innocent roles have individual powers and follow the Innocent team's task/win objectives.
+- Innocents win by completing all required tasks or correctly identifying/eliminating the Impostor side through voting.
+
+### IMPOSTOR
+- IMPOSTOR is a category, not a generic special role.
+- Special roles inside this category have Impostor powers.
+- Impostor-category players do not complete tasks.
+- Their objective is to eliminate the Innocent side while avoiding identification.
+
+### NEUTRAL
+- NEUTRAL is a category, not a generic special role.
+- Roles inside this category have independent objectives and win conditions.
+- Neutral roles are neither Innocent nor Impostor.
+- Task requirements depend on the individual Neutral role.
+
+## Role reveal screen
+At match start, every player sees:
+1. "YOUR CATEGORY" and the category name.
+2. "YOUR ROLE" and the assigned role name.
+3. A short description of the role's power/objective.
+
+Example: Category = INNOCENT; Role = DETECTIVE.
+A plain player sees Category = INNOCENT; Role = INNOCENT, with a task-focused description.
 
 ## Win conditions
-- Innocents win by completing all required tasks, or by correctly identifying/eliminating the Imposter team through voting.
-- Imposters win by eliminating the Innocent team according to the final match rules.
+- Innocents win by completing all required tasks, or by correctly identifying/eliminating the Impostor side through voting.
+- Impostors win by eliminating the Innocent side according to final match rules.
 - Neutral roles win by completing their own role-specific objective.
 - Exact tie, disconnect, and simultaneous-win rules remain undecided.
 
@@ -24,17 +48,6 @@ A social-deduction mode where players receive hidden roles, complete tasks, obse
 - A player can press the meeting button near the table to start a meeting.
 - Discussion and voting rules, meeting limits, and cooldowns are not finalized.
 
-## Roles
-The owner asked for a 31-role proposal to rate with:
-- 🟢 Keep
-- 🟡 Modify
-- 🔴 Remove
-
-See `ROLE_VOTING_CATALOGUE.md`. No proposed role should be treated as approved until the owner votes.
-
-## Design principles
-- Keep roles understandable and distinct.
-- Avoid overlapping abilities unless there is a clear balance reason.
-- Special roles should be optional and configurable.
-- Do not guarantee that every special role appears in every match.
-- Role distribution should account for player count and fairness.
+## Roles and research
+See `ROLE_VOTING_CATALOGUE.md` for the 31-role proposal and Among Us reference notes.
+The three-category architecture is owner-confirmed; individual proposed roles await owner voting.
