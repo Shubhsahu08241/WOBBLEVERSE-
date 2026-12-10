@@ -10,26 +10,28 @@ Wobbleverse is planned as a colorful, high-quality 3D cartoon party game with ro
 
 ## Main modes
 1. **Knockout** — players share a floating-island / arena space, collect randomly spawning funny items, and try to knock opponents out of the arena. Last player standing wins.
-2. **Imposter** — social deduction with Innocent, Imposter, and Neutral role teams/categories. Players complete tasks, identify the Imposter, and use meeting-table buttons to call meetings.
+2. **Imposter** — social deduction with Innocent/Crewmate, Imposter, and Neutral role categories. Players complete tasks, identify the Imposter, and use meeting-table buttons to call meetings.
 
 ## Knockout mode — current decisions
 - Minimum 2 players; maximum 10 players.
 - Room admin chooses the player count and round count.
 - Items spawn around the arena; players pick them up and use them.
-- Knocked-out players can be picked up and thrown off the arena.
+- Knocked-out players can be picked up and tossed off the arena as a cartoon interaction.
 - Multiple maps/arena layouts are planned.
-- A universal Giant chance system may make a normal weapon/item spawn as a Giant version; no separate Giant weapon catalogue.
-- The aircraft item replaces Rainbow Rocket: players can ride it around the map and launch one missile; after launch, the aircraft automatically returns.
-- Funny items catalogue and owner voting are in `docs/WEAPONS/FUNNY_ITEMS_CATALOGUE.md`.
+- A universal Giant chance system may make a normal item spawn as a Giant version; no separate Giant-only catalogue.
+- The aircraft item replaces Rainbow Rocket: players can ride it around the map and launch one fictional cartoon projectile; after launch, the aircraft automatically returns.
+- Existing funny-items catalogue: `docs/WEAPONS/FUNNY_ITEMS_CATALOGUE.md`.
 
 ## Imposter mode — current decisions
 - Up to 15 players.
-- Roles include Innocent, Imposter, and Neutral categories.
-- Innocents can win by identifying/eliminating the Imposter team through voting or by completing all required tasks.
-- Imposters aim to eliminate the Innocent team.
-- Neutral roles have their own independent objectives.
+- Three categories: **CREWMATE / INNOCENT**, **IMPOSTER**, and **NEUTRAL**.
+- Crewmates complete tasks and use information/meetings to identify the Imposter team.
+- Imposters pursue their team objective and do not complete Crewmate tasks.
+- Neutral roles have independent objectives and win conditions.
 - Players can press a meeting button near the meeting table to start a meeting.
-- The owner will rate a proposed 31-role catalogue before roles are finalized. See `docs/GAME_MODES/ROLE_VOTING_CATALOGUE.md`.
+- The supplied image's 48 roles are documented separately in `docs/GAME_MODES/ROLES/`.
+- Team counts: 24 Crewmate, 12 Imposter, 12 Neutral. All remain research candidates until owner voting.
+- [Open the role research library](docs/GAME_MODES/ROLES/README.md).
 
 ## Characters and progression
 - Rounded, cute, slightly chubby 3D cartoon characters.
@@ -38,7 +40,7 @@ Wobbleverse is planned as a colorful, high-quality 3D cartoon party game with ro
 - Character collection book shows owned/unlocked characters.
 - Players can select unlocked victory animations/emotes and special Imposter elimination animations.
 - XP, character unlocks, outfits, emotes, and trophies are planned.
-- No character designs or final logo have been approved/generated yet.
+- No final logo has been approved or generated yet. See [repository logo concept](docs/BRANDING/REPOSITORY_LOGO_CONCEPT.md).
 
 ## Art direction
 - Colorful but polished 3D cartoon presentation.
@@ -47,11 +49,13 @@ Wobbleverse is planned as a colorful, high-quality 3D cartoon party game with ro
 
 ## Project structure
 - `docs/GAME_MODES/` — mode rules and role catalogue.
+- `docs/GAME_MODES/ROLES/` — 48 role research pages grouped by category.
 - `docs/CHARACTERS/` — character art direction and collection system.
-- `docs/WEAPONS/` — funny item and weapon catalogue.
+- `docs/WEAPONS/` — existing funny-item catalogue (game-only concepts).
 - `docs/PROGRESSION/` — XP, trophies, unlocks, and cosmetics.
 - `docs/UI/` — lobby, selection, collection, and results screens.
+- `docs/BRANDING/` — original repository logo concept.
 - `docs/ROADMAP.md` — staged development plan.
 
 ## Status
-Planning only. No game code or final game assets have been created. The title **Wobbleverse** remains provisional until the owner explicitly approves it. All proposed abilities, timings, and percentages marked as suggestions still need owner approval and gameplay testing.
+Planning only. No game code or final game assets have been created. The title **Wobbleverse** remains provisional until the owner explicitly approves it. Role abilities, timings, percentages, and win conditions still need owner approval and gameplay testing.

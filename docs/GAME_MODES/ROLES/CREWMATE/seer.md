@@ -1,0 +1,23 @@
+# Seer
+
+- **Wobbleverse category:** CREWMATE
+- **Image tier:** Not a Chance
+- **Review status:** Research reference only — not approved for final gameplay
+
+## What this role does
+Can reveal or inspect another player's broad alignment, depending on the game settings.
+
+## Main objective
+Identify whether a player belongs to a friendly or hostile faction.
+
+## Wobbleverse design notes
+- This is a starting reference, not a copy-ready specification.
+- Create original visuals, UI, timings, cooldowns, limits, and win rules.
+- Keep effects playful, non-graphic, and suitable for a cartoon party game.
+- The owner has not approved this role or its balance.
+
+## Research note
+Town of Us R reference; exact information granularity varies.
+
+## Source
+[https://github.com/gabrielyotoo/Town-Of-Us-R](https://github.com/gabrielyotoo/Town-Of-Us-R)
