@@ -38,7 +38,9 @@ The earlier floating-island resource / BedWars-style mode is not part of the cur
 - Innocents complete tasks and identify the Impostor side.
 - A meeting can be called by pressing the button near the meeting table.
 - At match start, players see both their category and assigned role, plus a short description.
-- See `GAME_MODES/ROLE_VOTING_CATALOGUE.md` for the 31-role proposal and Among Us reference notes.
+- Among Us count reference (Wikipedia, checked 10 Dec 2026): 9 Crewmate-aligned role types (standard Crewmate + 8 special/ghost roles), 4 Impostor-aligned types (standard Impostor + 3 special roles), and 0 Neutral roles. Because IMPOSTOR is a category in Wobbleverse, only its 3 special roles are listed under it. Guardian Angel and Influencer are ghost-related roles.
+- Wobbleverse retains its original NEUTRAL category; its roles will be designed separately.
+- See `GAME_MODES/ROLE_VOTING_CATALOGUE.md` for the full source-mapped roster and counting notes.
 
 ## Characters
 - Many selectable characters, including free characters and unlockable characters.
@@ -67,5 +69,5 @@ The earlier floating-island resource / BedWars-style mode is not part of the cur
 ## Open decisions
 - Final game title and logo.
 - Final item list, effects, cooldowns, durations, spawn rates, and Giant chance.
-- Final 31-role voting results and role balance.
+- Whether to rename/adapt the Among Us reference roles, especially the two ghost-related roles; original Neutral role designs; final role balance.
 - Exact map list, room settings, scoring, and progression economy.
