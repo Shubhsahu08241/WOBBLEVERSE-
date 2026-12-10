@@ -1,39 +1,45 @@
 # Mode 1 — Knockout
 
 ## Core idea
-A funny physics-based party arena. All active players share one arena. Random items appear during the match; players pick them up and use their effects to knock opponents off the floating arena.
+A funny physics-based multiplayer party arena. Players share one arena, collect randomly spawning items, and try to knock each other out. The last player standing wins the round.
 
-## Confirmed rules
+## Room and players
 - Minimum players: 2.
 - Maximum players: 10.
-- The room admin chooses the player limit within that range.
-- All players start in the same arena.
-- Random items spawn in the arena.
-- Players can pick up items and use them against opponents.
-- A player who falls off the arena is eliminated for the current round.
-- A player may knock an opponent out, pick them up, and throw them off the arena.
-- Eliminated players can return in the next round.
-- The room creator/admin chooses how many rounds are played.
-- The mode has a score system and a trophy-style result/winner presentation.
-- Do not make dancing the required winner animation; the user prefers a trophy-focused result similar in spirit to Stickman Party's Trophy mode.
+- Room admin chooses the player count.
+- Room admin chooses the number of rounds.
+- Room creator/admin controls the room settings.
+- Multiple maps are planned, including compact floating-island arenas.
 
-## Physics and feel
-- Funny knockback and ragdoll-like reactions can add comedy, while controls should remain predictable.
-- Carrying and throwing an already-knocked-out opponent should be a readable, deliberate interaction.
-- Falling off the arena means round elimination; avoid confusing edge cases.
+## Gameplay
+- Items spawn around the arena.
+- Players pick up items and use them against opponents.
+- Players can be knocked off the arena.
+- A player who has been knocked out can be picked up and thrown off the arena as a funny interaction.
+- Last player standing wins the round.
+- Results feed into a score/placement system across the selected rounds.
 
-## Items mentioned by the owner
-- Banana
-- Hammer
-- Boxing gloves
-- Bat
-- Blower
-- More funny props and gadgets will be reviewed in a separate catalogue.
+## Item rules
+- See `../WEAPONS/FUNNY_ITEMS_CATALOGUE.md` for the full proposed item list and owner voting status.
+- The owner wants funny, varied items: hammers, bananas, boxing gloves, bats, throwable objects, gadgets, and special items.
+- Giant is a chance-based modifier applied to a normal item. Do not create separate Giant versions as separate catalogue entries.
+- Giant chance percentage is not yet approved; 5% was only an initial suggestion and needs owner confirmation.
+- Rare items should be balanced and should not guarantee a win.
 
-## To decide later
-- Exact round count options and match-end scoring.
-- Whether players have a short protection/re-entry phase at round start.
-- Arena hazards and map variations.
-- Exact carry/throw controls and timing.
-- Whether the last surviving player earns the round win, and how team/group play (if any) works.
-- Full item catalogue, item rarity, spawn rates, and balancing.
+## Owner-proposed special items and effects
+- **Bubble Bomb / anchor idea:** use it while falling to lock the player in one place so other players cannot pick them up. Suggested duration: 10 seconds; owner has not approved the duration yet.
+- **Jelly Ball:** on hit, creates a jelly-like screen effect. Suggested duration: 4 seconds; not finalized.
+- **Balloon Bomb:** cooldown suggested at 15 seconds; not finalized.
+- **Blower:** cooldown suggested at 8 seconds; not finalized.
+- **Spring Launcher:** cooldown suggested at 12 seconds; not finalized.
+- **Trampoline:** disappears after a suggested 20 seconds; not finalized.
+- **Mini Tornado:** very rare, suggested 1% spawn chance.
+- **Slime Launcher:** very rare special version, suggested 1% chance; can make the whole floor slippery. Suggested duration: 12 seconds; not finalized.
+- **Air Protection** (renamed from Air Cushion): protects the player from thrown items for a suggested 5 seconds; not finalized.
+- **Disco Ball:** creates a disco atmosphere; characters dance and cannot attack during the effect. Suggested duration: 6 seconds; not finalized.
+- **Foam Finger:** kept as a 1% rare item.
+- **Magic Wand:** kept as a 1% rare item. Its funny effect pool is awaiting owner review.
+- **Aircraft** (replaces Rainbow Rocket): player can ride it around the map and launch one missile. After missile launch, the aircraft automatically returns. Missile effect and cooldown are not finalized.
+
+## Important balance note
+All suggested percentages, cooldowns, and durations are provisional. Test on Android and PC before finalizing. Avoid items that remove player control for too long or create unavoidable wins.
