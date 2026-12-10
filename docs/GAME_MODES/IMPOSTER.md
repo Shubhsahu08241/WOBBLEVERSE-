@@ -27,6 +27,15 @@ The owner confirmed exactly three categories: **INNOCENT**, **IMPOSTOR**, and **
 - Roles inside this category have independent objectives and win conditions.
 - Neutral roles are neither Innocent nor Impostor.
 - Task requirements depend on the individual Neutral role.
+- Among Us has no Neutral role alignment in the Wikipedia role summary; Wobbleverse Neutral roles will be original and designed separately.
+
+## Among Us role-count reference (Wikipedia, checked 10 December 2026)
+- Crewmate-aligned: 9 role types total — standard Crewmate plus Engineer, Scientist, Guardian Angel, Noisemaker, Tracker, Detective, Judge, and Influencer.
+- Impostor-aligned: 4 role types total — standard Impostor plus Shapeshifter, Phantom, and Viper. In Wobbleverse, standard Impostor is the category label, so the three special roles are listed beneath it.
+- Neutral: 0 in Among Us.
+- Guardian Angel and Influencer are ghost-related roles, not ordinary living roles assigned at the start.
+
+See `ROLE_VOTING_CATALOGUE.md` for the complete source-mapped roster and counting explanation.
 
 ## Role reveal screen
 At match start, every player sees:
@@ -47,7 +56,3 @@ A plain player sees Category = INNOCENT; Role = INNOCENT, with a task-focused de
 - A meeting table is present.
 - A player can press the meeting button near the table to start a meeting.
 - Discussion and voting rules, meeting limits, and cooldowns are not finalized.
-
-## Roles and research
-See `ROLE_VOTING_CATALOGUE.md` for the 31-role proposal and Among Us reference notes.
-The three-category architecture is owner-confirmed; individual proposed roles await owner voting.
