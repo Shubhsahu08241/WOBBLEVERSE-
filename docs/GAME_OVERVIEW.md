@@ -31,13 +31,14 @@ The earlier floating-island resource / BedWars-style mode is not part of the cur
 
 ## Imposter mode
 - Up to 15 players.
-- Role categories: Innocent, Imposter, Neutral.
-- Innocents complete tasks and identify the Imposter team.
-- Innocents can win by completing all required tasks or by correctly identifying/eliminating the Imposter team through voting.
-- Imposters try to eliminate the Innocent team while avoiding identification.
-- Neutral roles have their own independent win objectives.
+- Exactly three role categories: INNOCENT, IMPOSTOR, NEUTRAL.
+- INNOCENT contains the plain Innocent role (no special power; completes tasks) and special Innocent roles (powers plus Innocent team objectives).
+- IMPOSTOR is a category, not a generic role; its special roles have Impostor powers and do not complete tasks.
+- NEUTRAL is a category, not a generic role; its roles have independent objectives and win conditions.
+- Innocents complete tasks and identify the Impostor side.
 - A meeting can be called by pressing the button near the meeting table.
-- A proposed 31-role catalogue is awaiting owner ratings. See `GAME_MODES/ROLE_VOTING_CATALOGUE.md`.
+- At match start, players see both their category and assigned role, plus a short description.
+- See `GAME_MODES/ROLE_VOTING_CATALOGUE.md` for the 31-role proposal and Among Us reference notes.
 
 ## Characters
 - Many selectable characters, including free characters and unlockable characters.
